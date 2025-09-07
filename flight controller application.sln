@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "flight controller application", "flight controller application.vbproj", "{16AAB357-1370-AC67-3DE5-771CEB9D3BA1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{16AAB357-1370-AC67-3DE5-771CEB9D3BA1}.Debug|x86.ActiveCfg = Debug|x86
+		{16AAB357-1370-AC67-3DE5-771CEB9D3BA1}.Debug|x86.Build.0 = Debug|x86
+		{16AAB357-1370-AC67-3DE5-771CEB9D3BA1}.Release|x86.ActiveCfg = Release|x86
+		{16AAB357-1370-AC67-3DE5-771CEB9D3BA1}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8CD3823F-C4EF-43FD-B515-3DFE51268758}
+	EndGlobalSection
+EndGlobal
